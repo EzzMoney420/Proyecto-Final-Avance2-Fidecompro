@@ -1,11 +1,10 @@
 package server.core.export;
 
 import common.model.Invoice;
-
 import java.io.File;
 import java.io.FileWriter;
 
-public class TxtInvoiceExportStrategy extends BaseInvoiceExportStrategy {
+public class TxtInvoiceExporter extends BaseInvoiceExporter {
 
     @Override
     public File export(Invoice invoice, String path) throws ExportException {
@@ -14,13 +13,13 @@ public class TxtInvoiceExportStrategy extends BaseInvoiceExportStrategy {
             if (f.getParentFile() != null) f.getParentFile().mkdirs();
 
             try (FileWriter w = new FileWriter(f)) {
-                w.write(buildHeader(invoice));
-                w.write(buildLines(invoice));
-                w.write(buildTotals(invoice));
+                w.write(header(invoice));
+                w.write(lines(invoice));
+                w.write(totals(invoice));
             }
             return f;
         } catch (Exception e) {
-            throw new ExportException("Error exportando TXT: " + e.getMessage(), e);
+            throw new ExportException("Error exportando TXT", e);
         }
     }
 }

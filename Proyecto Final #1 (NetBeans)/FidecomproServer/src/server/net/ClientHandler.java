@@ -146,9 +146,8 @@ public class ClientHandler implements Runnable {
                     Invoice inv = (Invoice)p.get("invoice");
                     String path = (String)p.get("path");
 
-                    server.core.export.InvoiceExportStrategy exporter = new server.core.export.TxtInvoiceExportStrategy();
+                   server.core.export.InvoiceExporter exporter = new server.core.export.TxtInvoiceExporter();
                     java.io.File f = exporter.export(inv, path);
-
                     return Response.ok(f, "Factura exportada.");
                 }
 
