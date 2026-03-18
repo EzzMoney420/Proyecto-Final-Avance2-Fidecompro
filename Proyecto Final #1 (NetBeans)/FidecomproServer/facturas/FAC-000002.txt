@@ -1,0 +1,14 @@
+Fidecompro - Factura
+Numero: FAC-000002
+Fecha: 2026-02-17 19:56
+Cliente: samantha - 118394742
+Atendido por: Administrador
+Metodo pago: EFECTIVO
+--------------------------------------------------
+COD        PRODUCTO            CANT     P.UNIT      TOTAL
+--------------------------------------------------
+P002       frijoles               3    1600,00    5424,00
+--------------------------------------------------
+Subtotal: 4800,00
+Impuestos: 624,00
+TOTAL: 5424,00

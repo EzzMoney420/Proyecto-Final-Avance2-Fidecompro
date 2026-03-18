@@ -1,0 +1,14 @@
+Fidecompro - Factura
+Numero: FAC-000001
+Fecha: 2026-02-17 19:09
+Cliente: ANTONIO - 11111
+Atendido por: Administrador
+Metodo pago: EFECTIVO
+--------------------------------------------------
+COD        PRODUCTO            CANT     P.UNIT      TOTAL
+--------------------------------------------------
+P001       ARROZ                  2    1500,00    3390,00
+--------------------------------------------------
+Subtotal: 3000,00
+Impuestos: 390,00
+TOTAL: 3390,00
